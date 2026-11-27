@@ -25,8 +25,20 @@ export default function Page() {
           backImage='/img/disc/parceros-back.jpg'
           url='https://open.spotify.com/embed/album/3slO3uTViaxwHzbcAJhRqu?utm_source=generator'
         />
-         <Disc title='Rayo de luz - La voz del Alma' year='2015' frontImage='/img/disc/rayo.jpg' backImage='/img/disc/rayo-back.jpg' />
-        <Disc title='República Independiente de la Alegría' year='2013' frontImage='/img/disc/republica.jpg' backImage='/img/disc/republica-back.jpg' />
+        <Disc
+          title='Rayo de luz - La voz del Alma'
+          year='2015'
+          frontImage='/img/disc/rayo.jpg'
+          backImage='/img/disc/rayo-back.jpg'
+          url='https://open.spotify.com/embed/album/2s0hxRH7YPoOVBRGOZG6mr?utm_source=generator&si=801023f6f6214796'
+        />
+        <Disc
+          title='República Independiente de la Alegría'
+          year='2013'
+          frontImage='/img/disc/republica.jpg'
+          backImage='/img/disc/republica-back.jpg'
+          url='https://open.spotify.com/embed/album/5MvlMl8nKQKO7aBx3y3V3L?si=_EM-M6yqSOy9izCTpZOqKA'
+        />
       </div>
     </div>
   );
